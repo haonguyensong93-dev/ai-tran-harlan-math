@@ -1,26 +1,17 @@
-# Ái Trân & Harlan — Math Adventure Kingdom
+# Ái Trân & Harlan – Math Adventure v3
 
-A family-friendly Vietnamese math learning game. Static HTML/CSS/JS; no server or external dependencies.
+## Deploy to GitHub Pages
+1. Create a public repository (for example `ai-tran-harlan-math`).
+2. Upload `index.html` to the repository root.
+3. Open Settings → Pages.
+4. Select Deploy from a branch → `main` → `/ (root)` → Save.
+5. Open `https://USERNAME.github.io/REPOSITORY/`.
 
-## Run locally
-Open `index.html` in a modern browser. Keep the `assets` folder beside it.
+## Privacy and storage
+- The app is a static website. Progress is stored in the current browser using Local Storage.
+- Other people can open the same public URL and play their own local copy, but their progress is not shared with your device.
+- The uploaded family photos are embedded in the public HTML. Anyone who can access the public repository may download them. Only publish if you are comfortable sharing these photos publicly.
+- There is no account system, cloud database, cross-device sync, or verified child account.
 
-## Publish with GitHub Pages
-1. Create a public repository (e.g. `ai-tran-harlan-math`).
-2. Upload `index.html`, `README.md`, and the `assets/` folder to the repository root.
-3. In Settings → Pages, select Deploy from a branch, `main`, `/ (root)`.
-4. Open `https://YOUR-USERNAME.github.io/ai-tran-harlan-math/`.
-
-## Features
-- Adaptive practice chooses the currently least-mastered eligible skill.
-- Seven skill domains: number sense, addition/subtraction, multiplication/division, fractions, patterns/logic, geometry/measurement, and word problems.
-- Progression, XP, coins, gems, stars, unlockable zones and cosmetic shop.
-- Parent view, daily target, JSON backup/restore and CSV export.
-- Local-only persistence using browser localStorage. No accounts, analytics trackers, ads, or payments.
-- Synthesized sound effects and optional synthesized background melody; no audio files required.
-
-## Important limitations
-- Learning mastery is a lightweight estimate from in-game responses, not a standardized educational assessment.
-- Progress is stored separately in each browser/device. Export and import a backup to transfer it.
-- The generated hero artwork is a stylized family-inspired illustration, not a photographic likeness. Replace it with a separately approved commissioned/custom avatar asset if a closer likeness is required.
-- This is a static single-player game; there is no cloud sync or multiplayer backend.
+## Learning note
+Question generation includes arithmetic, multiplication/division, fractions, word problems, patterns, geometry and mixed operations. Mastery figures are heuristic practice indicators, not standardized assessments.
